@@ -1,0 +1,12 @@
+Practical -5 CSS
+
+
+
+
+
+
+body { font-family: Arial, sans-serif; margin: 0; background: #f5f5f5; }
+header { background: #7c3aed; color: white; text-align: center; padding: 15px; }
+header img { max-width: 100%; height: auto; }
+section { background: white; margin: 15px auto; padding: 15px; max-width: 700px; border-radius: 8px; }
+a { color: #7c3aed; }
